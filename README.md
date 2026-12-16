@@ -1,7 +1,6 @@
 # Integrating Fuuz with Microsoft Teams
 
 **Accelerator:** channel posts and direct messages from Fuuz to Microsoft Teams
-**Site:** https://accelerators.fuuz.com/teams-chat-accelerator/
 **Audience:** Fuuz partners and customer integrators who build on Fuuz and own (or work with whoever owns) the customer's Microsoft 365 tenant.
 
 > **Scope and disclaimer**
